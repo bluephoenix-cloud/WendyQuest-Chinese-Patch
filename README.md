@@ -29,7 +29,7 @@
 
 ![设置](settings.png)
 
-![物品菜单](items.png)
+![道具菜单](item.jpg)
 
 ![剧情对话](dialogue.jpg)
 
