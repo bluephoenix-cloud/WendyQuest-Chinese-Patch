@@ -6,8 +6,8 @@
 
 适配 Windows Steam 版 build **26578620**（App ID **3339970**）。补丁需要本地英文原版文件，通过差分生成中文文件。
 
-- [下载汉化补丁 v1.00](https://github.com/bluephoenix-cloud/WendyQuest-Chinese-Patch/releases/download/v1.00/WendyQuest-Chinese-Patch-v1.00.zip)
-- [下载 SHA-256 校验文件](https://github.com/bluephoenix-cloud/WendyQuest-Chinese-Patch/releases/download/v1.00/WendyQuest-Chinese-Patch-v1.00.zip.sha256)
+- [下载汉化补丁 v1.01](https://github.com/bluephoenix-cloud/WendyQuest-Chinese-Patch/releases/download/v1.01/WendyQuest-Chinese-Patch-v1.01.zip)
+- [下载 SHA-256 校验文件](https://github.com/bluephoenix-cloud/WendyQuest-Chinese-Patch/releases/download/v1.01/WendyQuest-Chinese-Patch-v1.01.zip.sha256)
 
 ## 安装与恢复
 
