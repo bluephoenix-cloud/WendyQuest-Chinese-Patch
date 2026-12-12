@@ -23,7 +23,7 @@
 
 以下为测试副本中的早期版本演示。
 
-![标题画面](title.png)
+![标题画面](title.jpg)
 
 ![设置](settings.png)
 
