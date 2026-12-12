@@ -1,6 +1,6 @@
 # WendyQuest 简体中文汉化补丁
 
-《WendyQuest: Legend of the Four Corner Stones》的非官方简体中文补丁。
+《温蒂大冒险：四角石传说(WendyQuest: Legend of the Four Corner Stones)》的非官方简体中文补丁。
 
 ## 下载与适配
 
